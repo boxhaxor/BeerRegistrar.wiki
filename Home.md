@@ -19,4 +19,5 @@ npm install --global gulp-cli
 
 
 Then you should be able to run the front end:
-gulp watch && npm start
+npm start
+-This will setup the watch with gulp and also spin up a lite webserver.
