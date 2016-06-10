@@ -14,6 +14,9 @@ Source/FrontEnd
 type:
 npm install
 
+Install gulp unless already have it installed:
+npm install --global gulp-cli
+
 
 Then you should be able to run the front end:
 gulp watch && npm start
